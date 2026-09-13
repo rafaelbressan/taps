@@ -35,6 +35,12 @@ Valem para o TAPS **e** para o Tezzet, e moram no repositório do **Tezzet**, ao
 
 O que a SPEC-0001 decide especificamente para o TAPS está resumido em [`spec/README.md`](spec/README.md) — inclusive a custódia da chave de payout, que está **decidida**.
 
+## Segurança
+
+| Documento | O que é |
+|---|---|
+| [`security/PAREAMENTO-CELULAR-DESKTOP.md`](security/PAREAMENTO-CELULAR-DESKTOP.md) | Modelo de ameaça do canal celular ↔ desktop do companion mobile (BRES-49). Rascunho aguardando revisão de Tezos Core & Crypto — nenhum código de app usa este desenho antes disso |
+
 ## Operação
 
 | Documento | O que é |
